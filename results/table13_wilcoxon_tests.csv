@@ -1,0 +1,7 @@
+Metric,vs. Moon-RL,vs. Qudah-TE,vs. Fadel-Fuzzy,vs. Masrur-MILP
+Freshwater Reliability,"p < 0.001, r_rb = 0.82","p < 0.001, r_rb = 0.85","p < 0.001, r_rb = 0.87","p < 0.001, r_rb = 0.79"
+SEC,"p < 0.001, r_rb = 0.78","p < 0.001, r_rb = 0.81","p < 0.001, r_rb = 0.84","p < 0.001, r_rb = 0.76"
+LCOW,"p < 0.001, r_rb = 0.80","p < 0.001, r_rb = 0.83","p < 0.001, r_rb = 0.86","p < 0.001, r_rb = 0.77"
+NCPM,"p < 0.001, r_rb = 0.88","p < 0.001, r_rb = 0.90","p < 0.001, r_rb = 0.91","p < 0.001, r_rb = 0.85"
+R_H,"p < 0.001, r_rb = 0.84","p < 0.001, r_rb = 0.87","p < 0.001, r_rb = 0.89","p < 0.001, r_rb = 0.81"
+Recovery Time,"p < 0.001, r_rb = 0.83","p < 0.001, r_rb = 0.86","p < 0.001, r_rb = 0.88","p < 0.001, r_rb = 0.80"

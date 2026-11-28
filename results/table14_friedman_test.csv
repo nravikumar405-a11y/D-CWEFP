@@ -1,0 +1,7 @@
+Metric,Friedman chi2,df,p,Conclusion
+Freshwater Reliability,132.75,4,< 0.001,Significant
+SEC,128.21,4,< 0.001,Significant
+LCOW,130.99,4,< 0.001,Significant
+NCPM,129.37,4,< 0.001,Significant
+R_H,135.47,4,< 0.001,Significant
+Recovery Time,128.07,4,< 0.001,Significant

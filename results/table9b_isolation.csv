@@ -1,0 +1,13 @@
+SITE,VARIANT,REL (%),SEC (kWh/m3),NCPM,R_H,REC_TIME (h)
+Kandla,Frozen baseline (no NCPM/CWECI),94.20 +/- 0.16,3.25 +/- 0.02,0.93 +/- 0.02,0.81 +/- 0.01,6.39 +/- 0.28
+Kandla,Same policy + NCPM/CWECI access,96.45 +/- 0.20,3.13 +/- 0.02,0.71 +/- 0.01,0.89 +/- 0.01,4.90 +/- 0.17
+Kandla,Frozen GVAR + no state update into NCPM,94.66 +/- 0.17,3.23 +/- 0.03,0.87 +/- 0.01,0.84 +/- 0.01,6.26 +/- 0.23
+Kandla,Full D-CWEFP,97.14 +/- 0.11,3.09 +/- 0.02,0.60 +/- 0.01,0.92 +/- 0.01,4.11 +/- 0.16
+Chennai,Frozen baseline (no NCPM/CWECI),92.98 +/- 0.15,3.32 +/- 0.02,1.02 +/- 0.02,0.78 +/- 0.01,7.50 +/- 0.27
+Chennai,Same policy + NCPM/CWECI access,95.24 +/- 0.13,3.19 +/- 0.01,0.82 +/- 0.01,0.85 +/- 0.01,5.61 +/- 0.24
+Chennai,Frozen GVAR + no state update into NCPM,93.44 +/- 0.18,3.27 +/- 0.03,0.97 +/- 0.02,0.80 +/- 0.01,6.69 +/- 0.28
+Chennai,Full D-CWEFP,96.35 +/- 0.12,3.12 +/- 0.02,0.75 +/- 0.01,0.88 +/- 0.01,4.77 +/- 0.19
+Visakhapatnam,Frozen baseline (no NCPM/CWECI),90.64 +/- 0.24,3.41 +/- 0.02,1.20 +/- 0.02,0.72 +/- 0.01,8.84 +/- 0.29
+Visakhapatnam,Same policy + NCPM/CWECI access,93.51 +/- 0.10,3.26 +/- 0.02,0.98 +/- 0.02,0.81 +/- 0.01,7.16 +/- 0.27
+Visakhapatnam,Frozen GVAR + no state update into NCPM,91.39 +/- 0.28,3.39 +/- 0.02,1.13 +/- 0.01,0.75 +/- 0.01,7.94 +/- 0.18
+Visakhapatnam,Full D-CWEFP,94.94 +/- 0.22,3.18 +/- 0.02,0.86 +/- 0.01,0.86 +/- 0.01,5.41 +/- 0.21

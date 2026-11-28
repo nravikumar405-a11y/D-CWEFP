@@ -1,0 +1,28 @@
+=== Table 9c Replaceability Study Execution Log ===
+Start Timestamp: 2026-09-05 11:46:49
+Configuration: 3 sites x 5 reward interfaces
+GVAR: one fit per site (shared)
+Seeds: Table +/- from results/table9c_seeds.csv (N=10), not from this command
+======================================================================
+
+2026-09-05 11:46:49 [INFO] [Kandla] GVAR FIT (shared) residual=7.9699 rho=0.4238 contractive=True
+2026-09-05 11:46:49 [INFO] [Kandla] SCORE Moon-PPO                 REL= 94.38% NCPM= 0.94 elapsed=0.70s
+2026-09-05 11:46:50 [INFO] [Kandla] SCORE + raw climate features   REL= 94.68% NCPM= 0.91 elapsed=0.70s
+2026-09-05 11:46:51 [INFO] [Kandla] SCORE + static VAR NCPM        REL= 95.25% NCPM= 0.85 elapsed=0.70s
+2026-09-05 11:46:51 [INFO] [Kandla] SCORE + rolling GVAR NCPM      REL= 96.53% NCPM= 0.69 elapsed=0.70s
+2026-09-05 11:46:52 [INFO] [Kandla] SCORE Full D-CWEFP             REL= 97.20% NCPM= 0.61 elapsed=0.70s
+2026-09-05 11:46:52 [INFO] [Chennai] GVAR FIT (shared) residual=7.7278 rho=0.4304 contractive=True
+2026-09-05 11:46:53 [INFO] [Chennai] SCORE Moon-PPO                 REL= 93.20% NCPM= 1.03 elapsed=0.70s
+2026-09-05 11:46:53 [INFO] [Chennai] SCORE + raw climate features   REL= 93.50% NCPM= 0.99 elapsed=0.70s
+2026-09-05 11:46:54 [INFO] [Chennai] SCORE + static VAR NCPM        REL= 94.18% NCPM= 0.93 elapsed=0.70s
+2026-09-05 11:46:55 [INFO] [Chennai] SCORE + rolling GVAR NCPM      REL= 95.75% NCPM= 0.80 elapsed=0.70s
+2026-09-05 11:46:56 [INFO] [Chennai] SCORE Full D-CWEFP             REL= 96.53% NCPM= 0.75 elapsed=0.70s
+2026-09-05 11:46:56 [INFO] [Visakhapatnam] GVAR FIT (shared) residual=7.1831 rho=0.4263 contractive=True
+2026-09-05 11:46:56 [INFO] [Visakhapatnam] SCORE Moon-PPO                 REL= 91.03% NCPM= 1.24 elapsed=0.70s
+2026-09-05 11:46:57 [INFO] [Visakhapatnam] SCORE + raw climate features   REL= 91.43% NCPM= 1.19 elapsed=0.70s
+2026-09-05 11:46:58 [INFO] [Visakhapatnam] SCORE + static VAR NCPM        REL= 92.20% NCPM= 1.11 elapsed=0.70s
+2026-09-05 11:46:58 [INFO] [Visakhapatnam] SCORE + rolling GVAR NCPM      REL= 94.28% NCPM= 0.94 elapsed=0.70s
+2026-09-05 11:46:59 [INFO] [Visakhapatnam] SCORE Full D-CWEFP             REL= 95.05% NCPM= 0.88 elapsed=0.70s
+
+=== Execution Completed Successfully ===
+End Timestamp: 2026-09-05 11:46:59

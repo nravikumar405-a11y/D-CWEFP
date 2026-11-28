@@ -1,0 +1,8 @@
+site_name,state,latitude,longitude,daily_demand_m3_day,regime,cyclone_risk
+Kandla,Gujarat,23.0,70.22,1200.0,Arid / Semi-Arid,Moderate
+Mumbai,Maharashtra,18.96,72.82,1800.0,West Coast Tropical Wet/Dry,Moderate
+Kochi,Kerala,9.93,76.26,1100.0,Southwest Humid Tropical,Low
+Chennai,Tamil Nadu,13.08,80.27,1600.0,Southeast Humid Tropical (Water-Stressed),High
+Visakhapatnam,Andhra Pradesh,17.68,83.21,1400.0,East Coast Cyclone-Prone Tropical,Very High
+Bhubaneswar,Odisha,20.29,85.82,1300.0,East Coast Sub-Humid / Cyclone-Prone,Severe
+Kolkata,West Bengal,22.57,88.36,1500.0,Deltaic Humid Tropical / Tidal,High

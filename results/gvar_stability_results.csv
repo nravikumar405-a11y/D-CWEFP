@@ -1,0 +1,2 @@
+State_Dimension,Temporal_Order_p,Window_Days_W,Convergence_Status,Final_Residual_Loss,Active_Sparsity_Edges,Adjacency_Frobenius_Norm,Spectral_Radius_rho,Asymptotic_Stability
+14,2,30,False,9.8682,14,1.0,0.4941,True
